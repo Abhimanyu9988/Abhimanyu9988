@@ -18,9 +18,9 @@ Here are some ideas to get you started:
 <!-- contrib-log:start -->
 ## Open-source contributions
 
-**17 merged PRs** · 2 in review · 4 closed · **12 PRs reviewed** · 49 comments on others' issues and PRs · 11 issues opened
+**17 merged PRs** · 2 in review · 4 closed · **12 PRs reviewed** · 49 comments on others' issues and PRs · 12 issues opened
 
-Active since Feb 2024 across 9 repositories · components `area:k8s`, `chart:operator`, `exporter/azuredataexplorer`, `exporter/elasticsearch`, `internal/k8sinventory`, `processor/probabilisticsampler`, `processor/transform`, `receiver/flinkmetrics`, `receiver/k8scluster`, `receiver/kubeletstats`, `receiver/sqlserver`
+Active since Feb 2024 across 10 repositories · components `area:k8s`, `chart:operator`, `exporter/azuredataexplorer`, `exporter/elasticsearch`, `internal/k8sinventory`, `processor/probabilisticsampler`, `processor/transform`, `receiver/flinkmetrics`, `receiver/k8scluster`, `receiver/kubeletstats`, `receiver/sqlserver`
 
 5 publications (9 citations) · 3 peer reviews for Discover Computing and IEEE Access
 
@@ -60,11 +60,11 @@ Active since Feb 2024 across 9 repositories · components `area:k8s`, `chart:ope
 
 ### Recent activity
 
+- 2026-12-03 · Issue · open · [#5426 requests: signed X-Amz-* values stay in exception.message, exception.stacktrace and otel.status_description when a presigned URL request fails to connect (0.66b3)](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/5426) · opentelemetry-python-contrib
 - 2026-11-25 · Issue · closed · [#21491 Backport #20572 to maintenance/v2.x: Java source launcher detected as JDK tool](https://github.com/open-telemetry/opentelemetry-java-instrumentation/issues/21491) · opentelemetry-java-instrumentation
 - 2026-11-23 · Review · changes requested · [#53455 [exporter/azuredataexplorer] Add opt-in Ingest V2 queued ingestion](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53455#pullrequestreview-6024890832) · opentelemetry-collector-contrib
 - 2026-11-17 · Comment · [#5910 operator-restart e2e test is flaky](https://github.com/open-telemetry/opentelemetry-operator/issues/5910#issuecomment-6963259547) · opentelemetry-operator
 - 2026-11-16 · Issue · open · [#53170 [receiver/flinkmetrics] Add optional restarting time total (restartingTimeTotal)](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53170) · opentelemetry-collector-contrib
-- 2026-11-12 · Comment · [#5897 Target allocator: `_link` in `/jobs/{job}/targets` returns 404](https://github.com/open-telemetry/opentelemetry-operator/issues/5897#issuecomment-6837808357) · opentelemetry-operator
 
 ### Publications
 
@@ -395,6 +395,17 @@ _2 older items kept in [contributions.json](contributions.json)._
 | Date | Type | Item |
 |---|---|---|
 | 2026-11-25 | Issue · closed | [#21491 Backport #20572 to maintenance/v2.x: Java source launcher detected as JDK tool](https://github.com/open-telemetry/opentelemetry-java-instrumentation/issues/21491) |
+
+</details>
+
+#### open-telemetry/opentelemetry-python-contrib
+
+<details>
+<summary><b>general</b> · 1 issue</summary>
+
+| Date | Type | Item |
+|---|---|---|
+| 2026-12-03 | Issue · open | [#5426 requests: signed X-Amz-* values stay in exception.message, exception.stacktrace and otel.status_description when a presigned URL request fails to connect (0.66b3)](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/5426) |
 
 </details>
 
