@@ -2,6 +2,18 @@
   "records": [
     {
       "component": "general",
+      "date": "2026-12-04",
+      "number": 5426,
+      "on": "issue",
+      "on_own_item": true,
+      "parent_url": "https://github.com/open-telemetry/opentelemetry-python-contrib/issues/5426",
+      "repo": "open-telemetry/opentelemetry-python-contrib",
+      "title": "requests: signed X-Amz-* values stay in exception.message, exception.stacktrace and otel.status_description when a presigned URL request fails to connect (0.66b3)",
+      "type": "comment",
+      "url": "https://github.com/open-telemetry/opentelemetry-python-contrib/issues/5426#issuecomment-7416664413"
+    },
+    {
+      "component": "general",
       "date": "2026-12-03",
       "number": 5426,
       "repo": "open-telemetry/opentelemetry-python-contrib",
@@ -1800,7 +1812,7 @@
       "venue": "Discover Computing"
     },
     {
-      "citations": 9,
+      "citations": 10,
       "component": "general",
       "date": "2026-01-01",
       "date_label": "2026",
