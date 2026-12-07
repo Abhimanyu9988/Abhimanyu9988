@@ -476,6 +476,7 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 
 | Repository | Issue or PR | Role |
 |---|---|---|
+| opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Exponential histogram metrics are dropped during conversion](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52823) | opened |
 | opentelemetry-collector-contrib | [\[receiver/splunkhec\] return 503 Server is busy on transient pipeline errors](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51408) | commented |
 | opentelemetry-python-contrib | [requests: signed X-Amz-* values stay in exception.message, exception.stacktrace and otel.status_description when a presigned URL request fails to connect (0.66b3)](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/5426) | opened |
 | opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Compress the payload the ingest options declare as gzip](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52907) | commented |
@@ -485,7 +486,6 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 | semantic-conventions | [Add k8s controller spec](https://github.com/open-telemetry/semantic-conventions/issues/4074) | commented |
 | semantic-conventions | [\[k8s\] Promote k8s pod volume metrics to release candidate](https://github.com/open-telemetry/semantic-conventions/issues/4156) | commented |
 | opentelemetry-collector-contrib | [\[receiver/sqlserver\] Query-plan obfuscation produces invalid XML with duplicate xmlns attributes](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/50111) | commented |
-| opentelemetry-collector-contrib | [Promote `kubeletstats` Receiver to Stable - Community Support](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52265) | commented |
 
 […and 35 more](https://github.com/search?type=issues&q=commenter%3AAbhimanyu9988%20org%3Aopen-telemetry)
 
