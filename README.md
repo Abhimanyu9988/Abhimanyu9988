@@ -430,7 +430,7 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 
 ### Upstream open-source contributions
 
-**17** merged PRs · **2** open PRs · **12** PRs reviewed · **12** issues opened · **10** repositories
+**17** merged PRs · **2** open PRs · **13** PRs reviewed · **12** issues opened · **10** repositories
 
 #### Merged pull requests
 
@@ -460,6 +460,7 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 
 | Reviewed | Repository | Pull request |
 |---|---|---|
+| 2026-12-07 | opentelemetry-collector-contrib | [\[receiver/flinkmetrics\] Add optional cumulative job restarting time](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53989) |
 | 2026-11-23 | opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Add opt-in Ingest V2 queued ingestion](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53455) |
 | 2026-11-09 | opentelemetry-collector-contrib | [\[receiver/kubeletstats\] Added k8s.pod.filesystem.inode.used metric](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52877) |
 | 2026-11-03 | opentelemetry-collector-contrib | [\[chore\]\[exporter/azuredataexplorer\] Add tanmaya-panda1 as code owner](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52654) |
@@ -469,14 +470,14 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 | 2026-10-26 | opentelemetry-collector-contrib | [\[receiver/flinkmetrics\] Add opt-in flink.job.id resource attribute](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51638) |
 | 2026-10-21 | opentelemetry-helm-charts | [feat(kube-stack): support additional instrumentation fields](https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2470) |
 | 2026-10-10 | opentelemetry-collector-contrib | [\[chore\] \[exporter/elasticsearch\] Deflake TestExporterRetriesAfterElasticsearchRecovers by simulating the outage deterministically](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/50781) |
-| 2026-10-08 | opentelemetry-collector-contrib | [\[chore\]\[receiver/k8scluster\] migrated semconv from v1.9.0 to v1.40.0 in metadata.go](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51874) |
 
-[…and 2 more](https://github.com/search?type=pullrequests&q=is%3Apr%20reviewed-by%3AAbhimanyu9988%20-author%3AAbhimanyu9988%20org%3Aopen-telemetry)
+[…and 3 more](https://github.com/search?type=pullrequests&q=is%3Apr%20reviewed-by%3AAbhimanyu9988%20-author%3AAbhimanyu9988%20org%3Aopen-telemetry)
 
 #### Issues and discussions
 
 | Repository | Issue or PR | Role |
 |---|---|---|
+| opentelemetry-collector-contrib | [\[receiver/flinkmetrics\] Add optional restarting time total (restartingTimeTotal)](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53170) | opened |
 | opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Exponential histogram metrics are dropped during conversion](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52823) | opened |
 | opentelemetry-collector-contrib | [\[receiver/splunkhec\] return 503 Server is busy on transient pipeline errors](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51408) | commented |
 | opentelemetry-python-contrib | [requests: signed X-Amz-* values stay in exception.message, exception.stacktrace and otel.status_description when a presigned URL request fails to connect (0.66b3)](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/5426) | opened |
@@ -486,7 +487,6 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 | opentelemetry-collector-contrib | [\[receiver/k8scluster\] Add an optional k8s.cluster.uid resource attribute](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/50180) | commented |
 | semantic-conventions | [Add k8s controller spec](https://github.com/open-telemetry/semantic-conventions/issues/4074) | commented |
 | semantic-conventions | [\[k8s\] Promote k8s pod volume metrics to release candidate](https://github.com/open-telemetry/semantic-conventions/issues/4156) | commented |
-| opentelemetry-collector-contrib | [\[receiver/sqlserver\] Query-plan obfuscation produces invalid XML with duplicate xmlns attributes](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/50111) | commented |
 
 […and 35 more](https://github.com/search?type=issues&q=commenter%3AAbhimanyu9988%20org%3Aopen-telemetry)
 
