@@ -1,6 +1,30 @@
 {
   "records": [
     {
+      "author": "mohit-nagaraj",
+      "component": "receiver/flinkmetrics",
+      "date": "2026-12-07",
+      "number": 53989,
+      "parent_url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53989",
+      "repo": "open-telemetry/opentelemetry-collector-contrib",
+      "review_state": "approved",
+      "title": "[receiver/flinkmetrics] Add optional cumulative job restarting time",
+      "type": "review",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53989#pullrequestreview-6222808659"
+    },
+    {
+      "component": "exporter/azuredataexplorer",
+      "date": "2026-12-07",
+      "number": 52823,
+      "on": "issue",
+      "on_own_item": true,
+      "parent_url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52823",
+      "repo": "open-telemetry/opentelemetry-collector-contrib",
+      "title": "[exporter/azuredataexplorer] Exponential histogram metrics are dropped during conversion",
+      "type": "comment",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52823#issuecomment-7482701534"
+    },
+    {
       "component": "general",
       "date": "2026-12-04",
       "number": 5426,
@@ -31,6 +55,18 @@
       "title": "Backport #20572 to maintenance/v2.x: Java source launcher detected as JDK tool",
       "type": "issue",
       "url": "https://github.com/open-telemetry/opentelemetry-java-instrumentation/issues/21491"
+    },
+    {
+      "component": "general",
+      "date": "2026-11-25",
+      "number": 53281,
+      "on": "pr",
+      "on_own_item": true,
+      "parent_url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53281",
+      "repo": "open-telemetry/opentelemetry-collector-contrib",
+      "title": "[chore] Nominate Abhimanyu Bajaj as triager",
+      "type": "comment",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53281#issuecomment-7158885390"
     },
     {
       "author": "pragatibaheti",
@@ -106,7 +142,7 @@
       "date": "2026-11-16",
       "number": 53170,
       "repo": "open-telemetry/opentelemetry-collector-contrib",
-      "state": "open",
+      "state": "closed",
       "title": "[receiver/flinkmetrics] Add optional restarting time total (restartingTimeTotal)",
       "type": "issue",
       "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53170"
