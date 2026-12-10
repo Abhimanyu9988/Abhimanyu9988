@@ -477,10 +477,10 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 
 | Repository | Issue or PR | Role |
 |---|---|---|
-| opentelemetry-collector-contrib | [\[receiver/flinkmetrics\] Add optional restarting time total (restartingTimeTotal)](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53170) | opened |
-| opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Exponential histogram metrics are dropped during conversion](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52823) | opened |
 | opentelemetry-collector-contrib | [\[receiver/splunkhec\] return 503 Server is busy on transient pipeline errors](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51408) | commented |
 | opentelemetry-python-contrib | [requests: signed X-Amz-* values stay in exception.message, exception.stacktrace and otel.status_description when a presigned URL request fails to connect (0.66b3)](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/5426) | opened |
+| opentelemetry-collector-contrib | [\[receiver/flinkmetrics\] Add optional restarting time total (restartingTimeTotal)](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53170) | opened |
+| opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Exponential histogram metrics are dropped during conversion](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52823) | opened |
 | opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Compress the payload the ingest options declare as gzip](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52907) | commented |
 | opentelemetry-java-instrumentation | [Backport #20572 to maintenance/v2.x: Java source launcher detected as JDK tool](https://github.com/open-telemetry/opentelemetry-java-instrumentation/issues/21491) | opened |
 | opentelemetry-collector-contrib | [Promote `kubeletstats` Receiver to Stable - Observability](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52264) | commented |
