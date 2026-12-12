@@ -443,7 +443,7 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 
 ### Upstream open-source contributions
 
-**17** merged PRs · **2** open PRs · **13** PRs reviewed · **12** issues opened · **10** repositories
+**17** merged PRs · **2** open PRs · **15** PRs reviewed · **12** issues opened · **10** repositories
 
 #### Merged pull requests
 
@@ -473,6 +473,8 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 
 | Reviewed | Repository | Pull request |
 |---|---|---|
+| 2026-12-11 | opentelemetry-collector-contrib | [\[exporter/azure_data_explorer\] Fix panic on non-string host.name resource attribute](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54135) |
+| 2026-12-11 | opentelemetry-collector-contrib | [\[exporter/azure_data_explorer\] Export exponential histogram metrics](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53936) |
 | 2026-12-07 | opentelemetry-collector-contrib | [\[receiver/flinkmetrics\] Add optional cumulative job restarting time](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53989) |
 | 2026-11-23 | opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Add opt-in Ingest V2 queued ingestion](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53455) |
 | 2026-11-09 | opentelemetry-collector-contrib | [\[receiver/kubeletstats\] Added k8s.pod.filesystem.inode.used metric](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52877) |
@@ -481,10 +483,8 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 | 2026-10-28 | opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Propagate context to ingestion submission](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51903) |
 | 2026-10-27 | opentelemetry-collector-contrib | [\[chore\] Move @JonathanWamsley To Emeritus](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52366) |
 | 2026-10-26 | opentelemetry-collector-contrib | [\[receiver/flinkmetrics\] Add opt-in flink.job.id resource attribute](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51638) |
-| 2026-10-21 | opentelemetry-helm-charts | [feat(kube-stack): support additional instrumentation fields](https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2470) |
-| 2026-10-10 | opentelemetry-collector-contrib | [\[chore\] \[exporter/elasticsearch\] Deflake TestExporterRetriesAfterElasticsearchRecovers by simulating the outage deterministically](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/50781) |
 
-[…and 3 more](https://github.com/search?type=pullrequests&q=is%3Apr%20reviewed-by%3AAbhimanyu9988%20-author%3AAbhimanyu9988%20org%3Aopen-telemetry)
+[…and 5 more](https://github.com/search?type=pullrequests&q=is%3Apr%20reviewed-by%3AAbhimanyu9988%20-author%3AAbhimanyu9988%20org%3Aopen-telemetry)
 
 #### Issues and discussions
 
@@ -492,9 +492,9 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 |---|---|---|
 | opentelemetry-python-contrib | [requests: signed X-Amz-* values stay in exception.message, exception.stacktrace and otel.status_description when a presigned URL request fails to connect (0.66b3)](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/5426) | opened |
 | opentelemetry-collector-contrib | [\[receiver/splunkhec\] return 503 Server is busy on transient pipeline errors](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51408) | commented |
+| opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Exponential histogram metrics are dropped during conversion](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52823) | opened |
 | opentelemetry-collector-contrib | [\[receiver/kubeletstats\] Add optional per-pod ephemeral-storage inode metrics (InodesUsed / InodesFree / Inodes)](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52240) | commented |
 | opentelemetry-collector-contrib | [\[receiver/flinkmetrics\] Add optional restarting time total (restartingTimeTotal)](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53170) | opened |
-| opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Exponential histogram metrics are dropped during conversion](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52823) | opened |
 | opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Compress the payload the ingest options declare as gzip](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52907) | commented |
 | opentelemetry-java-instrumentation | [Backport #20572 to maintenance/v2.x: Java source launcher detected as JDK tool](https://github.com/open-telemetry/opentelemetry-java-instrumentation/issues/21491) | opened |
 | opentelemetry-collector-contrib | [Promote `kubeletstats` Receiver to Stable - Observability](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52264) | commented |
