@@ -2,6 +2,42 @@
   "records": [
     {
       "component": "general",
+      "date": "2026-12-11",
+      "number": 5426,
+      "on": "issue",
+      "on_own_item": true,
+      "parent_url": "https://github.com/open-telemetry/opentelemetry-python-contrib/issues/5426",
+      "repo": "open-telemetry/opentelemetry-python-contrib",
+      "title": "requests: signed X-Amz-* values stay in exception.message, exception.stacktrace and otel.status_description when a presigned URL request fails to connect (0.66b3)",
+      "type": "comment",
+      "url": "https://github.com/open-telemetry/opentelemetry-python-contrib/issues/5426#issuecomment-7628912110"
+    },
+    {
+      "author": "tanmaya-panda1",
+      "component": "exporter/azuredataexplorer",
+      "date": "2026-12-11",
+      "number": 54135,
+      "parent_url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54135",
+      "repo": "open-telemetry/opentelemetry-collector-contrib",
+      "review_state": "approved",
+      "title": "[exporter/azure_data_explorer] Fix panic on non-string host.name resource attribute",
+      "type": "review",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54135#pullrequestreview-6300634566"
+    },
+    {
+      "author": "tanmaya-panda1",
+      "component": "exporter/azuredataexplorer",
+      "date": "2026-12-11",
+      "number": 53936,
+      "parent_url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53936",
+      "repo": "open-telemetry/opentelemetry-collector-contrib",
+      "review_state": "approved",
+      "title": "[exporter/azure_data_explorer] Export exponential histogram metrics",
+      "type": "review",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53936#pullrequestreview-6304385223"
+    },
+    {
+      "component": "general",
       "date": "2026-12-10",
       "number": 429,
       "repo": "kubernetes-sigs/ingress2gateway",

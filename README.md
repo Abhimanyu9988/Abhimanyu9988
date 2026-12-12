@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 <!-- contrib-log:start -->
 ## Open-source contributions
 
-**17 merged PRs** · 2 in review · 4 closed · **13 PRs reviewed** · 49 comments on others' issues and PRs · 13 issues opened
+**17 merged PRs** · 2 in review · 4 closed · **15 PRs reviewed** · 49 comments on others' issues and PRs · 13 issues opened
 
 Active since Feb 2024 across 11 repositories · components `area:k8s`, `chart:operator`, `exporter/azuredataexplorer`, `exporter/elasticsearch`, `internal/k8sinventory`, `processor/probabilisticsampler`, `processor/transform`, `receiver/flinkmetrics`, `receiver/k8scluster`, `receiver/kubeletstats`, `receiver/sqlserver`
 
@@ -60,11 +60,11 @@ Active since Feb 2024 across 11 repositories · components `area:k8s`, `chart:op
 
 ### Recent activity
 
+- 2026-12-11 · Review · approved · [#54135 [exporter/azure_data_explorer] Fix panic on non-string host.name resource attribute](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54135#pullrequestreview-6300634566) · opentelemetry-collector-contrib
+- 2026-12-11 · Review · approved · [#53936 [exporter/azure_data_explorer] Export exponential histogram metrics](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53936#pullrequestreview-6304385223) · opentelemetry-collector-contrib
 - 2026-12-10 · Issue · open · [#429 ingress-nginx: no warning that permanent-redirect and app-root conversions keep the request query string](https://github.com/kubernetes-sigs/ingress2gateway/issues/429) · ingress2gateway
 - 2026-12-07 · Review · approved · [#53989 [receiver/flinkmetrics] Add optional cumulative job restarting time](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53989#pullrequestreview-6222808659) · opentelemetry-collector-contrib
 - 2026-12-03 · Issue · open · [#5426 requests: signed X-Amz-* values stay in exception.message, exception.stacktrace and otel.status_description when a presigned URL request fails to connect (0.66b3)](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/5426) · opentelemetry-python-contrib
-- 2026-11-25 · Issue · closed · [#21491 Backport #20572 to maintenance/v2.x: Java source launcher detected as JDK tool](https://github.com/open-telemetry/opentelemetry-java-instrumentation/issues/21491) · opentelemetry-java-instrumentation
-- 2026-11-23 · Review · changes requested · [#53455 [exporter/azuredataexplorer] Add opt-in Ingest V2 queued ingestion](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53455#pullrequestreview-6024890832) · opentelemetry-collector-contrib
 
 ### Publications
 
@@ -87,6 +87,27 @@ _2 older items kept in [contributions.json](contributions.json)._
 #### open-telemetry/opentelemetry-collector-contrib
 
 <details>
+<summary><b>exporter/azuredataexplorer</b> · 2 PRs · 6 PRs reviewed · 4 comments · 1 issue</summary>
+
+| Date | Type | Item |
+|---|---|---|
+| 2026-12-11 | Review · approved | [#54135 [exporter/azure_data_explorer] Fix panic on non-string host.name resource attribute](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54135#pullrequestreview-6300634566) |
+| 2026-12-11 | Review · approved | [#53936 [exporter/azure_data_explorer] Export exponential histogram metrics](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53936#pullrequestreview-6304385223) |
+| 2026-11-23 | Review · changes requested | [#53455 [exporter/azuredataexplorer] Add opt-in Ingest V2 queued ingestion](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53455#pullrequestreview-6024890832) |
+| 2026-11-06 | PR · merged 2026-11-09 | [#52822 [exporter/azuredataexplorer] Rename component type to azure_data_explorer](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52822) |
+| 2026-11-06 | Issue · open | [#52823 [exporter/azuredataexplorer] Exponential histogram metrics are dropped during conversion](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52823) |
+| 2026-11-03 | Review · approved | [#52654 [chore][exporter/azuredataexplorer] Add tanmaya-panda1 as code owner](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52654#pullrequestreview-5751022856) |
+| 2026-10-31 | Comment | [#49082 [exporter/azuredataexplorer] Support exporting min/max for histogram metrics](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49082#issuecomment-6549352933) |
+| 2026-10-31 | Comment | [#49082 [exporter/azuredataexplorer] Support exporting min/max for histogram metrics](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49082#issuecomment-6549342435) |
+| 2026-10-30 | Review · approved | [#50083 [exporter/azuredataexplorer] Add optional support for metric exemplars](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/50083#pullrequestreview-5717944836) |
+| 2026-10-29 | PR · merged 2026-10-30 | [#52500 [exporter/azuredataexplorer] Add Abhimanyu9988 as code owner and restore beta stability](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52500) |
+| 2026-10-28 | Review · approved | [#51903 [exporter/azuredataexplorer] Propagate context to ingestion submission](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51903#pullrequestreview-5688668076) |
+| 2026-10-28 | Comment | [#52282 [exporter/azuredataexplorer] Unmaintained component](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52282#issuecomment-6478876178) |
+| 2026-10-28 | Comment | [#51872 [exporter/azuredataexplorer] Configured timeout is ignored by ingestion submission](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51872#issuecomment-6478813101) |
+
+</details>
+
+<details>
 <summary><b>receiver/flinkmetrics</b> · 5 PRs · 3 PRs reviewed · 2 comments · 2 issues</summary>
 
 | Date | Type | Item |
@@ -103,25 +124,6 @@ _2 older items kept in [contributions.json](contributions.json)._
 | 2026-10-26 | Comment | [#51892 [receiver/flinkmetrics] is unmaintained](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51892#issuecomment-6424876425) |
 | 2026-10-13 | PR · merged 2026-10-26 | [#52019 [chore][receiver/flinkmetrics] Add Abhimanyu9988 as code owner](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52019) |
 | 2026-10-09 | Comment | [#51892 [receiver/flinkmetrics] is unmaintained](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51892#issuecomment-6080239361) |
-
-</details>
-
-<details>
-<summary><b>exporter/azuredataexplorer</b> · 2 PRs · 4 PRs reviewed · 4 comments · 1 issue</summary>
-
-| Date | Type | Item |
-|---|---|---|
-| 2026-11-23 | Review · changes requested | [#53455 [exporter/azuredataexplorer] Add opt-in Ingest V2 queued ingestion](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53455#pullrequestreview-6024890832) |
-| 2026-11-06 | PR · merged 2026-11-09 | [#52822 [exporter/azuredataexplorer] Rename component type to azure_data_explorer](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52822) |
-| 2026-11-06 | Issue · open | [#52823 [exporter/azuredataexplorer] Exponential histogram metrics are dropped during conversion](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52823) |
-| 2026-11-03 | Review · approved | [#52654 [chore][exporter/azuredataexplorer] Add tanmaya-panda1 as code owner](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52654#pullrequestreview-5751022856) |
-| 2026-10-31 | Comment | [#49082 [exporter/azuredataexplorer] Support exporting min/max for histogram metrics](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49082#issuecomment-6549352933) |
-| 2026-10-31 | Comment | [#49082 [exporter/azuredataexplorer] Support exporting min/max for histogram metrics](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49082#issuecomment-6549342435) |
-| 2026-10-30 | Review · approved | [#50083 [exporter/azuredataexplorer] Add optional support for metric exemplars](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/50083#pullrequestreview-5717944836) |
-| 2026-10-29 | PR · merged 2026-10-30 | [#52500 [exporter/azuredataexplorer] Add Abhimanyu9988 as code owner and restore beta stability](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52500) |
-| 2026-10-28 | Review · approved | [#51903 [exporter/azuredataexplorer] Propagate context to ingestion submission](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51903#pullrequestreview-5688668076) |
-| 2026-10-28 | Comment | [#52282 [exporter/azuredataexplorer] Unmaintained component](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52282#issuecomment-6478876178) |
-| 2026-10-28 | Comment | [#51872 [exporter/azuredataexplorer] Configured timeout is ignored by ingestion submission](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51872#issuecomment-6478813101) |
 
 </details>
 
