@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 <!-- contrib-log:start -->
 ## Open-source contributions
 
-**17 merged PRs** · 2 in review · 4 closed · **15 PRs reviewed** · 49 comments on others' issues and PRs · 13 issues opened
+**17 merged PRs** · 3 in review · 4 closed · **15 PRs reviewed** · 49 comments on others' issues and PRs · 13 issues opened
 
 Active since Feb 2024 across 11 repositories · components `area:k8s`, `chart:operator`, `exporter/azuredataexplorer`, `exporter/elasticsearch`, `internal/k8sinventory`, `processor/probabilisticsampler`, `processor/transform`, `receiver/flinkmetrics`, `receiver/k8scluster`, `receiver/kubeletstats`, `receiver/sqlserver`
 
@@ -48,6 +48,7 @@ Active since Feb 2024 across 11 repositories · components `area:k8s`, `chart:op
 
 ### In review
 
+- **[#54525 [receiver/flinkmetrics] Skip uninitialized operator watermarks](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54525)** · `receiver/flinkmetrics` · opentelemetry-collector-contrib · opened 2026-12-16
 - **[#53281 [chore] Nominate Abhimanyu Bajaj as triager](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53281)** · opentelemetry-collector-contrib · opened 2026-11-17
 - **[#52832 [receiver/flinkmetrics] Support additional JVM garbage collectors](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52832)** · `receiver/flinkmetrics` · opentelemetry-collector-contrib · opened 2026-11-06
 
@@ -108,10 +109,11 @@ _2 older items kept in [contributions.json](contributions.json)._
 </details>
 
 <details>
-<summary><b>receiver/flinkmetrics</b> · 5 PRs · 3 PRs reviewed · 2 comments · 2 issues</summary>
+<summary><b>receiver/flinkmetrics</b> · 6 PRs · 3 PRs reviewed · 2 comments · 2 issues</summary>
 
 | Date | Type | Item |
 |---|---|---|
+| 2026-12-16 | PR · open | [#54525 [receiver/flinkmetrics] Skip uninitialized operator watermarks](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54525) |
 | 2026-12-07 | Review · approved | [#53989 [receiver/flinkmetrics] Add optional cumulative job restarting time](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53989#pullrequestreview-6222808659) |
 | 2026-11-16 | Issue · closed | [#53170 [receiver/flinkmetrics] Add optional restarting time total (restartingTimeTotal)](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53170) |
 | 2026-11-06 | PR · open | [#52832 [receiver/flinkmetrics] Support additional JVM garbage collectors](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52832) |
