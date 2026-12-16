@@ -122,6 +122,13 @@
   ],
   "open": [
     {
+      "date": "2026-12-16",
+      "number": 54525,
+      "repo": "open-telemetry/opentelemetry-collector-contrib",
+      "title": "[receiver/flinkmetrics] Skip uninitialized operator watermarks",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54525"
+    },
+    {
       "date": "2026-11-17",
       "number": 53281,
       "repo": "open-telemetry/opentelemetry-collector-contrib",

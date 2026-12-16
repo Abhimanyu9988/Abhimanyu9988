@@ -445,7 +445,7 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 
 ### Upstream open-source contributions
 
-**17** merged PRs · **2** open PRs · **15** PRs reviewed · **12** issues opened · **10** repositories
+**17** merged PRs · **3** open PRs · **15** PRs reviewed · **12** issues opened · **10** repositories
 
 #### Merged pull requests
 
@@ -468,6 +468,7 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 
 | Opened | Repository | Pull request |
 |---|---|---|
+| 2026-12-16 | opentelemetry-collector-contrib | [\[receiver/flinkmetrics\] Skip uninitialized operator watermarks](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54525) |
 | 2026-11-17 | opentelemetry-collector-contrib | [\[chore\] Nominate Abhimanyu Bajaj as triager](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53281) |
 | 2026-11-06 | opentelemetry-collector-contrib | [\[receiver/flinkmetrics\] Support additional JVM garbage collectors](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52832) |
 
@@ -492,6 +493,7 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 
 | Repository | Issue or PR | Role |
 |---|---|---|
+| opentelemetry-collector-contrib | [\[exporter/splunkhec\] Exporter never sends X-Splunk-Request-Channel header; HEC rejects events with "Invalid data channel" / "Data channel is missing"](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52111) | commented |
 | opentelemetry-collector-contrib | [\[receiver/splunkhec\] return 503 Server is busy on transient pipeline errors](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51408) | commented |
 | opentelemetry-collector-contrib | [Database receivers force a single collection interval for all signals — no way to collect expensive/slow-changing signals less often](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49370) | commented |
 | opentelemetry-collector-contrib | [\[processor/k8sattributes\] Enrich peer (client/server) IPs with cluster-wide Kubernetes metadata, backed by a shared metadata cache](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51878) | commented |
@@ -501,7 +503,6 @@ _Rebuilt daily from GitHub's public record by [oss-scout](https://github.com/Abh
 | opentelemetry-collector-contrib | [\[receiver/kubeletstats\] Add optional per-pod ephemeral-storage inode metrics (InodesUsed / InodesFree / Inodes)](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52240) | commented |
 | opentelemetry-collector-contrib | [\[receiver/flinkmetrics\] Add optional restarting time total (restartingTimeTotal)](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53170) | opened |
 | opentelemetry-collector-contrib | [\[exporter/azuredataexplorer\] Compress the payload the ingest options declare as gzip](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52907) | commented |
-| opentelemetry-java-instrumentation | [Backport #20572 to maintenance/v2.x: Java source launcher detected as JDK tool](https://github.com/open-telemetry/opentelemetry-java-instrumentation/issues/21491) | opened |
 
 […and 35 more](https://github.com/search?type=issues&q=commenter%3AAbhimanyu9988%20org%3Aopen-telemetry)
 
